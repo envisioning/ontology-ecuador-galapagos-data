@@ -1708,7 +1708,7 @@
       "canonical_title": "Maritime Domain Awareness",
       "canonical_summary": "Integrated surveillance systems tracking vessel movements and activities across strategic waters",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1",
@@ -3800,6 +3800,8 @@
         "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Smartphones, field cameras and drones supply images of plants. A neural network trained on labeled examples of healthy and affected crops classifies what it sees. Near-infrared and thermal readings can reveal stress, such as changes in leaf temperature, that the eye misses. The model can run offline on a phone or field device.",
         "Farmers can get a diagnosis in the field without waiting for an agronomist or a laboratory test. Accuracy depends on training data that matches the local conditions, crop varieties and disease strains."
       ],
@@ -3874,6 +3876,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -4070,6 +4074,8 @@
         "caption": "It navigates around obstacles and locates the destination itself, which could cut delivery from hours to minutes."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A delivery drone picks up a package at a distribution center and flies it toward the customer. Satellite positioning guides the route, while cameras and other sensors detect obstacles. On arrival, the aircraft uses this navigation system to locate the delivery point precisely.",
         "The job is to move small, urgent or hard-to-reach deliveries without depending on roads and their traffic, such as taking blood samples or medicines to remote places. Its built-in limit is the battery, which has to power the whole flight."
       ],
@@ -4326,6 +4332,8 @@
         "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
         "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
       ],
@@ -4425,13 +4433,15 @@
       ]
     },
     "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1": {
-      "level": 7,
+      "level": 8,
       "explainer": "maritime-domain-awareness",
       "explainer_text": {
         "headline": "A ship with its transponder off can still show up on satellite radar.",
         "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
         "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
       ],
@@ -4495,6 +4505,16 @@
             "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
             "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-06-10",
+          "event": "The Maritime and Port Authority of Singapore awarded Kongsberg Norcontrol IT a contract for a maritime surveillance system covering the Singapore Strait and the approaches to Singapore Port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.kongsberg.com/news/news-archive/2009/contract-for-coastal-and-port-surveillance-system-for-singapore/",
+            "title": "Contract for coastal and port surveillance system for Singapore"
+          }
         }
       ]
     },
@@ -4506,6 +4526,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -4592,6 +4614,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -4668,6 +4692,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -4734,6 +4760,8 @@
         "caption": "Latency falls from over 600 ms in geostationary systems to as low as 20 to 40 ms, including for remote and mobile users."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "Hundreds or thousands of small satellites share the work of covering the ground. In broadband fleets, they relay data between user terminals and ground stations. Laser links can pass data directly from satellite to satellite, forming a mesh that needs fewer ground stations.",
         "Flying low shortens the signal path, so delay is far lower than with satellites in geostationary orbit. That serves remote areas, ships and aircraft where fiber or cellular networks do not reach. Adding satellites has a limit: in crowded fleets, signals can interfere with one another and degrade communication."
       ],
@@ -4880,6 +4908,8 @@
         "caption": "One chipset can talk to ground stations and to orbit, which extends coverage to places without towers."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A non-terrestrial link adapts the 5G radio interface to reach satellites. Signals take much longer to arrive, and satellite motion shifts their frequency, so the system adjusts timing and corrects the shift. The satellite either relays signals to the ground or carries the base station on board.",
         "One device chipset can then use towers or satellites, bringing connectivity and messaging to oceans, remote regions and disaster areas without a separate satellite service. Distance is the built-in limit, since a signal to orbit takes far longer than one to a nearby tower."
       ],
@@ -4964,6 +4994,8 @@
         "caption": "Coverage stays continuous on the move, so operators can manage fleets and monitor equipment in real time."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 48% of global active commercial aviation fleet.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "An antenna on the vessel or aircraft connects to satellites in low, medium or geostationary orbit. Aircraft can also use ground stations, and ships can fall back on cellular networks. The system switches between these links according to availability, delay and bandwidth, while electronically steered antennas hold the connection on the move.",
         "Crews and operators use the link to manage fleets, monitor equipment and serve passengers, instead of waiting for information until port or landing. Signals through geostationary satellites travel a long way, which adds a noticeable delay."
       ],
@@ -5100,6 +5132,8 @@
         "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The monitoring network gathers data from acoustic sensors, camera traps, satellite imagery and eDNA samples, which hold genetic traces left by organisms. Machine learning models recognize animals in images and classify recorded sounds, including specific calls or distress signals. The same analysis picks out threats, such as the noise of a chainsaw, and can send an alert to rangers.",
         "It is meant to watch large or remote areas continuously, where traditional surveys send specialists to cover small areas at infrequent intervals. Early warnings of illegal logging, poaching or deforestation give authorities a chance to step in before the damage grows."
       ],
@@ -5164,6 +5198,7 @@
         "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
         "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
         "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
       ],
@@ -5253,6 +5288,8 @@
     "tech:earth-observation-satellites-935f6f34-cfba-42e0-89a1-2d6e47dd40ed": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Instruments on the satellite record radiation coming from the ground, sea or air. Passive sensors pick up reflected sunlight or emitted heat, while active sensors such as radar send a signal and measure its echo. Radio links carry the data to ground stations, where software turns them into images and maps.",
         "The images support weather and climate work, farming, and the tracking of forests, water, land cover and geology. No sensor can maximize fine detail, wide coverage and the number of spectral bands, or slices of light, all at once. Optical instruments also depend on light and clear skies."
       ],
@@ -5347,6 +5384,8 @@
         "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
         "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
       ],
@@ -5453,6 +5492,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -5632,13 +5673,15 @@
       ]
     },
     "tech:maritime-domain-awareness-c3c69678-72ff-4cc1-bca4-7a3d33d971b3": {
-      "level": 7,
+      "level": 8,
       "explainer": "maritime-domain-awareness",
       "explainer_text": {
         "headline": "A ship with its transponder off can still show up on satellite radar.",
         "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
         "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
       ],
@@ -5702,6 +5745,16 @@
             "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
             "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-06-10",
+          "event": "The Maritime and Port Authority of Singapore awarded Kongsberg Norcontrol IT a contract for a maritime surveillance system covering the Singapore Strait and the approaches to Singapore Port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.kongsberg.com/news/news-archive/2009/contract-for-coastal-and-port-surveillance-system-for-singapore/",
+            "title": "Contract for coastal and port surveillance system for Singapore"
+          }
         }
       ]
     },
@@ -5713,6 +5766,8 @@
         "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Rules, Fiction, Dependencies.",
         "A multi-scale climate engine starts with a traditional Earth system model, which simulates global circulation on a coarse grid. It takes in diverse observations to keep the simulation tied to real conditions. AI downscalers then translate the coarse results into local detail finer than a kilometer. Machine learning stand-ins for parts of the physics, running on graphics processors, make many scenarios practical to compute.",
         "The engine is for testing how buildings, grids, ports or crops would fare under different emissions scenarios, including several hazards striking together. Its AI components only approximate the physics they stand in for, so their output has to be validated."
       ],
@@ -5757,6 +5812,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -5863,6 +5920,8 @@
         "caption": "Mountain refuges, expedition cruises and safari camps can get online without extensive ground cabling."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage: 9,000,000 customers.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Satellites in low, medium or geostationary orbit relay signals between users and ground stations. Users connect through dedicated terminals, such as flat antennas that steer their beam electronically, or in some systems directly from a phone. Low-orbit constellations hand each connection from one satellite to the next, and laser links can pass data between satellites.",
         "Such networks are meant for remote homes, ships, aircraft and emergency responders, without laying cable to each place. A low orbit shortens the signal path and cuts delay, but continuous global coverage from there takes hundreds or thousands of satellites."
       ],
@@ -6039,6 +6098,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6117,88 +6178,11 @@
         }
       ]
     },
-    "tech:satellite-navigation-af680cfa-283e-4476-acdb-81a8fff0756c": {
-      "level": 9,
-      "description": [
-        "Each navigation satellite broadcasts a signal stamped with a time exact to a few billionths of a second. The receiver measures how long signals from at least four satellites take to arrive. Three of them fix the position, and the fourth corrects the gap between the satellite clocks and the receiver's own clock.",
-        "Ships, aircraft and users on the ground rely on it to find where they are without sending any signal to the satellites for the fix. Because the signals are weak, other transmissions can drown them out or imitate them, and buildings that hide the sky reduce accuracy."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1958-03",
-          "event": "Frank McClure proposed reversing the method: with a known satellite orbit, the Doppler shift locates a receiver on Earth. He suggested a satellite system on this principle.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Transit_(satellite_navigation_system)",
-            "title": "Transit (satellite navigation system)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1958-05-12",
-          "event": "McClure filed the original patent application for a method of navigation using the Doppler shift of a satellite's radio transmitter (later US 3,172,108, through a 1964 continuation).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3172108A/en",
-            "title": "US3172108A - Method of navigation"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1959-09-17",
-          "event": "Transit 1A failed to reach orbit, but the signals received from it during the suborbital flight were used to verify the navigation concept.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://space.skyrocket.de/doc_sdat/transit-1.htm",
-            "title": "Transit 1A, 1B"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1961",
-          "event": "With the Transit 4A and 4B satellites in orbit, every element of the Transit satellite navigation system had been demonstrated, ahead of the Navy's early 1962 decision to deploy it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://keeptrack.space/deep-dive/transit-navigation-orbital-network",
-            "title": "How Transit Satellite Navigation Worked Before GPS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1963-12",
-          "event": "Transit 5BN-2, the first operational navigation satellite, was launched and used by US Navy surface and submarine forces until November 1964.",
-          "confidence": "high",
-          "source": {
-            "url": "https://thespacereview.com/article/4740/1",
-            "title": "Nuclear Transit: nuclear-powered navigation satellites in the early 1960s"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1968",
-          "event": "The MX702CA, described as the first commercial Transit satellite navigator, was introduced after the US Navy released Transit for non-military use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://wild-heerbrugg.ch/en/historie/meilensteine",
-            "title": "Milestones"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "1980",
-          "event": "By the 1980s navigators on thousands of warships, freighters and private vessels used the Transit system, with marine receivers from commercial makers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1171370",
-            "title": "Navstar 602S Transit Satellite Navigator"
-          }
-        }
-      ]
-    },
     "tech:x-ray-imaging-e6147815-c6b0-48e0-86dc-f02b935f8907": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "An X-ray beam enters the body or object, where some of it is absorbed or scattered. The rest reaches film or a digital sensor. Radiography records a single picture, while fluoroscopy shows a moving one. Computed tomography rotates the source and detectors around the subject and calculates cross sections.",
         "Doctors use it to see inside patients, security staff to check bags, and manufacturers to find flaws in welds without damaging the part. The limit is that X-rays are ionizing radiation: they can damage DNA, so the dose to a person must stay low."
       ],
@@ -6274,6 +6258,123 @@
           }
         }
       ]
+    },
+    "tech:satellite-navigation-af680cfa-283e-4476-acdb-81a8fff0756c": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and it is the standard choice: 98% of smartphones in China's domestic market.",
+        "No record yet: Cost, Fiction.",
+        "Each navigation satellite broadcasts a signal stamped with a time exact to a few billionths of a second. The receiver measures how long signals from at least four satellites take to arrive. Three of them fix the position, and the fourth corrects the gap between the satellite clocks and the receiver's own clock.",
+        "Ships, aircraft and users on the ground rely on it to find where they are without sending any signal to the satellites for the fix. Because the signals are weak, other transmissions can drown them out or imitate them, and buildings that hide the sky reduce accuracy."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1958-03",
+          "event": "Frank McClure proposed reversing the method: with a known satellite orbit, the Doppler shift locates a receiver on Earth. He suggested a satellite system on this principle.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Transit_(satellite_navigation_system)",
+            "title": "Transit (satellite navigation system)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1958-05-12",
+          "event": "McClure filed the original patent application for a method of navigation using the Doppler shift of a satellite's radio transmitter (later US 3,172,108, through a 1964 continuation).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3172108A/en",
+            "title": "US3172108A - Method of navigation"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1959-09-17",
+          "event": "Transit 1A failed to reach orbit, but the signals received from it during the suborbital flight were used to verify the navigation concept.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://space.skyrocket.de/doc_sdat/transit-1.htm",
+            "title": "Transit 1A, 1B"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1961",
+          "event": "With the Transit 4A and 4B satellites in orbit, every element of the Transit satellite navigation system had been demonstrated, ahead of the Navy's early 1962 decision to deploy it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://keeptrack.space/deep-dive/transit-navigation-orbital-network",
+            "title": "How Transit Satellite Navigation Worked Before GPS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1963-12",
+          "event": "Transit 5BN-2, the first operational navigation satellite, was launched and used by US Navy surface and submarine forces until November 1964.",
+          "confidence": "high",
+          "source": {
+            "url": "https://thespacereview.com/article/4740/1",
+            "title": "Nuclear Transit: nuclear-powered navigation satellites in the early 1960s"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1968",
+          "event": "The MX702CA, described as the first commercial Transit satellite navigator, was introduced after the US Navy released Transit for non-military use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://wild-heerbrugg.ch/en/historie/meilensteine",
+            "title": "Milestones"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1980",
+          "event": "By the 1980s navigators on thousands of warships, freighters and private vessels used the Transit system, with marine receivers from commercial makers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1171370",
+            "title": "Navstar 602S Transit Satellite Navigator"
+          }
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
