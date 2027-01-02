@@ -3817,23 +3817,13 @@
           }
         },
         {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "reached_on": "1994-11",
+          "event": "Hetzroni, Miles and colleagues used video images of plants with neural network and statistical classifiers to determine plant condition; Hetzroni's Purdue dissertation on this work tested lettuce with iron, zinc and nitrogen deficiencies.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11540182/",
+            "title": "Machine vision monitoring of plant health (Adv Space Res. 1994;14(11):203-12)"
           }
         },
         {
@@ -4447,23 +4437,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1981-12",
-          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/3043690.htm",
-            "title": "An architecture for fusion of multisensor ocean surveillance data"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1997-09",
-          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
-          "confidence": "high",
+          "reached_on": "1980-07-23",
+          "event": "Warren W. Willman of the US Naval Research Laboratory reported numerical tests of an algorithm that correlates and tracks ships for ocean surveillance, using simulated reports from periodic area scans and sporadic independent reports.",
+          "confidence": "low",
           "source": {
-            "url": "https://archive.org/details/DTIC_ADA333476",
-            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
+            "url": "https://archive.org/stream/DTIC_ADA088595/DTIC_ADA088595_djvu.txt",
+            "title": "NRL Report 8423 (DTIC ADA088595)"
           }
         },
         {
@@ -5198,7 +5178,8 @@
         "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
+        "It works in real use.",
+        "No record yet: Adoption.",
         "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
         "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
       ],
@@ -5225,12 +5206,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1991-09",
-          "event": "Carnegie Mellon's autonomous helicopter project began its attitude-control experiments on a model helicopter mounted on a swiveling arm. The attitude-control testbed measured ground-truth angles.",
-          "confidence": "low",
+          "reached_on": "1994-03",
+          "event": "Carnegie Mellon researchers Amidi, Mesaki and Kanade reported a control system able to hover a model helicopter on an indoor six-degree-of-freedom test stand, and results of estimating the helicopter's state with computer vision during actual flight.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
-            "title": "Project History (CMU autonomous helicopter)"
+            "url": "https://archive.org/stream/nasa_techdoc_19950005097/19950005097_djvu.txt",
+            "title": "Research on an autonomous vision-guided helicopter (AIAA-94-1240-CP)"
           }
         },
         {
@@ -5687,23 +5668,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1981-12",
-          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/3043690.htm",
-            "title": "An architecture for fusion of multisensor ocean surveillance data"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1997-09",
-          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
-          "confidence": "high",
+          "reached_on": "1980-07-23",
+          "event": "Warren W. Willman of the US Naval Research Laboratory reported numerical tests of an algorithm that correlates and tracks ships for ocean surveillance, using simulated reports from periodic area scans and sporadic independent reports.",
+          "confidence": "low",
           "source": {
-            "url": "https://archive.org/details/DTIC_ADA333476",
-            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
+            "url": "https://archive.org/stream/DTIC_ADA088595/DTIC_ADA088595_djvu.txt",
+            "title": "NRL Report 8423 (DTIC ADA088595)"
           }
         },
         {
@@ -6188,6 +6159,16 @@
       ],
       "history": [
         {
+          "level": 1,
+          "reached_on": "1895-11-08",
+          "event": "Wilhelm Röntgen discovered X-rays in Würzburg while experimenting with Lenard tubes.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/X-ray",
+            "title": "X-ray"
+          }
+        },
+        {
           "level": 3,
           "reached_on": "1895-12-28",
           "event": "Röntgen's paper 'On a New Kind of Rays' reported his experiments with X-rays, which had produced the first radiographic images.",
@@ -6342,38 +6323,30 @@
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
